@@ -1,0 +1,71 @@
+{
+  "terms": [
+    {
+      "term": "A",
+      "state_id": 1
+    },
+    {
+      "term": "B",
+      "state_id": 2
+    },
+    {
+      "term": "C",
+      "state_id": 3
+    },
+    {
+      "term": "D",
+      "state_id": 4
+    },
+    {
+      "term": "E",
+      "state_id": 5
+    },
+    {
+      "term": "F",
+      "state_id": 6
+    },
+    {
+      "term": "1",
+      "state_id": 7
+    },
+    {
+      "term": "2",
+      "state_id": 8
+    },
+    {
+      "term": "5",
+      "state_id": 9
+    },
+    {
+      "term": "4",
+      "state_id": 10
+    },
+    {
+      "term": "5",
+      "state_id": 11
+    },
+    {
+      "term": "6",
+      "state_id": 12
+    },
+    {
+      "term": "7",
+      "state_id": 13
+    },
+    {
+      "term": "8",
+      "state_id": 14
+    },
+    {
+      "term": "9",
+      "state_id": 15
+    },
+    {
+      "term": "0",
+      "state_id": 16
+    }
+  ],
+  "policy": {
+    "unknown": "ignore"
+  }
+}

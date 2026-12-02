@@ -1,0 +1,13 @@
+# Erzeugte Builds und persönliche CMake-Einstellungen
+/build/
+/out/
+/build-*/
+/CMakeUserPresets.json
+
+# Lokale Binärabhängigkeiten und erhaltene alte Build-Bäume
+/local-deps/libsodium/
+/archive/*/builds/
+
+# Python-Zwischenstände
+__pycache__/
+*.py[cod]

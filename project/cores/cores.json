@@ -1,0 +1,12 @@
+{
+  "cores": [
+    {
+      "id": 2,
+      "name": "LEXICON_CASE"
+    },
+    {
+      "id": 3,
+      "name": "LEXICON_DIGIT"
+    }
+  ]
+}

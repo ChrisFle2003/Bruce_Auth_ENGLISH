@@ -1,0 +1,10 @@
+{
+  "x_axis": 0,
+  "y_axis": 1,
+  "grid": 5,
+  "meta": {
+    "generator": "bruce_lexicon_vector_generator_v1",
+    "dimensions": 1024,
+    "vector_kind": "latent_random_dimensions"
+  }
+}

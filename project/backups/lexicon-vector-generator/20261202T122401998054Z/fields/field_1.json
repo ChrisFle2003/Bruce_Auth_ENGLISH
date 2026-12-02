@@ -1,0 +1,10 @@
+{
+  "id": 1,
+  "name": "lexicon_core_2_grid",
+  "selector": {
+    "core_id": 2
+  },
+  "x_proj": 1,
+  "y_proj": 2,
+  "grid": 5
+}

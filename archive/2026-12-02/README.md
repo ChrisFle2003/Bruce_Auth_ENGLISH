@@ -1,0 +1,3 @@
+# Historical material from 2 December 2026
+
+The [move manifest](move-manifest.json) records path mappings and checksums from an earlier cleanup; [README-preview.md](docs/README-preview.md) is the original German-language landing page retained as an archival artifact. The pre-correction [lexicon](project/lexicon-before-correction.json) and [generator](tools/generate_lexicon_vectors-before-project-fix.py) preserve the earlier inputs. The former five `builds/` trees and their logs described in the manifest are **not included in this checkout**. Historical CMake caches contained absolute paths and should not be reused even when available. Use the current [build guide](../../docs/development.md) and [project correction report](../../docs/project-generation.md) instead.

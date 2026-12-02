@@ -1,0 +1,48 @@
+{
+  "version": 2,
+  "cmakeMinimumRequired": { "major": 3, "minor": 20, "patch": 0 },
+  "configurePresets": [
+    {
+      "name": "core-debug",
+      "displayName": "Core: Debug mit Tests",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build/core-debug",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "BUILD_TESTING": "ON",
+        "BRUCE_BUILD_AUTH": "OFF"
+      }
+    },
+    {
+      "name": "auth-release",
+      "displayName": "Auth: Release mit System-Libsodium",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build/auth-release",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "BUILD_TESTING": "ON",
+        "BRUCE_BUILD_AUTH": "ON"
+      }
+    },
+    {
+      "name": "auth-local-release",
+      "displayName": "Auth: Release mit lokal vorhandenem Libsodium",
+      "inherits": "auth-release",
+      "binaryDir": "${sourceDir}/build/auth-local-release",
+      "environment": {
+        "PKG_CONFIG_LIBDIR": "${sourceDir}/local-deps/libsodium/usr/lib/x86_64-linux-gnu/pkgconfig",
+        "PKG_CONFIG_SYSROOT_DIR": "${sourceDir}/local-deps/libsodium"
+      }
+    }
+  ],
+  "buildPresets": [
+    { "name": "core-debug", "configurePreset": "core-debug" },
+    { "name": "auth-release", "configurePreset": "auth-release" },
+    { "name": "auth-local-release", "configurePreset": "auth-local-release" }
+  ],
+  "testPresets": [
+    { "name": "core-debug", "configurePreset": "core-debug", "output": { "outputOnFailure": true } },
+    { "name": "auth-release", "configurePreset": "auth-release", "output": { "outputOnFailure": true } },
+    { "name": "auth-local-release", "configurePreset": "auth-local-release", "output": { "outputOnFailure": true } }
+  ]
+}
